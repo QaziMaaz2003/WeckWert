@@ -3,3 +3,8 @@ dist
 .vite
 *.log
 .DS_Store
+
+# WordPress exports and credentials
+*.wpress
+LOGIN-DETAILS.txt
+admin-pass.txt

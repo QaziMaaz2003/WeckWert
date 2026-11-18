@@ -1,0 +1,9 @@
+/* Extra rules for the block editor so pages look close to the website while editing. */
+.editor-styles-wrapper { background: #fcfaf6; color: #3c4640; font-family: 'Manrope', system-ui, sans-serif; line-height: 1.7; overflow-x: visible; }
+.editor-styles-wrapper .wp-block-group.wk-section { max-width: none; }
+.editor-styles-wrapper .wk-tabs-src, .editor-styles-wrapper .wk-regions-src { display: grid; }
+.editor-styles-wrapper .wk-marquee__src { display: flex; }
+.editor-styles-wrapper [data-reveal] { opacity: 1; transform: none; }
+.editor-styles-wrapper .wk-ledger > .wk-cell { min-width: 0; }
+/* the preview of the contact form / project list shortcodes is just a placeholder box */
+.editor-styles-wrapper .wp-block-shortcode { background: #efebe2; border: 1px dashed #9b7f4b; padding: 14px 18px; font-family: ui-monospace, monospace; font-size: 13px; color: #003f20; }
