@@ -6,7 +6,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('WK_THEME_VERSION', '1.0.0');
+define('WK_THEME_VERSION', '1.0.1');
 
 /* The theme needs the "Weckwert Site Core" plugin for projects, settings and the contact form.
    If the plugin is switched off the public site keeps working with safe fallbacks instead of crashing.

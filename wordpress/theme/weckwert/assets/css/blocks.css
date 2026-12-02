@@ -30,10 +30,10 @@ html { scroll-behavior: smooth; }
 
 /* ---------- Header details ---------- */
 .wk-burger { position: relative; }
+.wk-burger__open { display: inline-flex; }
 .wk-burger__close { display: none; }
 .wk-burger[aria-expanded='true'] .wk-burger__open { display: none; }
 .wk-burger[aria-expanded='true'] .wk-burger__close { display: inline-flex; }
-.wk-burger span { display: inline-flex; }
 .wk-nav__list > li { margin: 0; }
 .wk-dropdown ul { margin: 0; padding: 0; list-style: none; }
 .wk-mobile__list, .wk-mobile__sub { margin: 0; padding: 0; list-style: none; }
@@ -91,6 +91,11 @@ html { scroll-behavior: smooth; }
 .wk-ledger--compact .wk-cell[class*='wk-ic-'] .wk-cell__title { margin-top: 18px; }
 .wk-cell .wk-cell__text { margin-top: 12px; }
 .wk-cell .wp-block-buttons { margin-top: 18px; }
+/* the two large "focus" cards (About) carry no number */
+.wk-ledger > .wk-cell--focus::after { display: none; }
+.wk-ledger .wk-cell--focus[class*='wk-ic-'] .wk-cell__title { margin-top: 26px; }
+/* a heading with its buttons in one column of a split layout */
+.wk-split > .wp-block-group > .wk-head:has(+ .wk-head__actions) { margin-bottom: 0; }
 /* a card with no icon: number sits first */
 .wk-cell:not([class*='wk-ic-'])::after { margin-top: 0; }
 
@@ -288,7 +293,7 @@ html { scroll-behavior: smooth; }
 
 /* ---------- Project cards, grid, spots (rendered by the plugin) ---------- */
 .wk-pgrid .wk-pcard[hidden] { display: none !important; }
-.wk-pcard p, .wk-pcard h3 { margin: 0; }
+:where(.wk-pcard) p, :where(.wk-pcard) h3 { margin: 0; }
 .wk-pcard__row { margin-top: 8px; }
 .wk-pcard__stat { margin-top: 10px; }
 .wk-spots .wk-spot { margin: 0; }
@@ -305,7 +310,7 @@ html { scroll-behavior: smooth; }
 .wk-bio__media img { height: auto; }
 
 /* ---------- Hero helpers (header is built by the theme) ---------- */
-.wk-hero p, .wk-pagehero p { margin: 0; }
+:where(.wk-hero, .wk-pagehero) p { margin: 0; } /* :where keeps the headline/intro spacing from site.css */
 .wk-pagehero__meta .wk-pmeta { margin: 0; padding: 0; list-style: none; }
 .wk-crumbs ol { padding: 0; list-style: none; }
 .wk-herostats { margin: 0; }
