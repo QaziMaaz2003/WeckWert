@@ -1,0 +1,13 @@
+/*
+Theme Name:        Weckwert
+Theme URI:         https://weckwert-commercial.com
+Description:       Custom theme for Weckwert Commercial, Inc. — forest green and gold, built to be edited in the normal WordPress editor. Works together with the "Weckwert Site Core" plugin. No license or paid add-on required.
+Version:           1.0.1
+Requires at least: 6.3
+Requires PHP:      7.4
+Author:            Weckwert Commercial
+License:           GPL-2.0-or-later
+Text Domain:       weckwert
+*/
+
+/* All site styling lives in assets/css/ (loaded by functions.php). */
